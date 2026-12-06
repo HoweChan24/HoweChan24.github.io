@@ -4,6 +4,12 @@ description = "Academic and professional services."
 
 [[items]]
 title = "Reviewer"
+subtitle = "Transportation Research Part E"
+date = "2026"
+content = "Served as a journal reviewer."
+
+[[items]]
+title = "Reviewer"
 subtitle = "Transport Policy"
 date = "2025"
 content = "Served as a journal reviewer."
